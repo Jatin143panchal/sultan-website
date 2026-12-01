@@ -10,6 +10,9 @@ export interface Product {
 }
 
 export const WHATSAPP_NUMBER = "919711681827";
+export const UPI_ID = "sultan.limited09@kotak";
+export const UPI_MERCHANT_NAME = "SULTAN WELLNESS PRIVATE LIMITED";
+export const UPI_QR_IMAGE = "/assets/images/upi-qr.jpg";
 
 export function formatINR(amount: number): string {
   return "₹" + Number(amount).toLocaleString("en-IN");
@@ -17,6 +20,17 @@ export function formatINR(amount: number): string {
 
 export function buildWhatsAppUrl(message: string): string {
   return `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(message)}`;
+}
+
+export function buildUpiUrl(amount: number, note: string): string {
+  const params = new URLSearchParams({
+    pa: UPI_ID,
+    pn: UPI_MERCHANT_NAME,
+    am: String(amount),
+    cu: "INR",
+    tn: note,
+  });
+  return `upi://pay?${params.toString()}`;
 }
 
 export const PRODUCTS: Product[] = [
