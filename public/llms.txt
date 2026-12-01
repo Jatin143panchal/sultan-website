@@ -1,0 +1,20 @@
+# Sultan Ayur Wellness
+
+> India's trusted Ayurvedic healthcare brand offering 100% natural, GMP & AYUSH certified herbal formulations with 100% Free Shipping and Secret Confidential Delivery across India.
+
+## Contact & Location
+- **Brand**: Sultan Ayur Wellness
+- **Address**: Excise Colony, Bilaspur, Himachal Pradesh 174001, India
+- **Phone / WhatsApp**: +91-9711681827 (https://api.whatsapp.com/send?phone=919711681827)
+- **Email**: suhanakhan3396@gmail.com
+- **Hours**: Monday–Saturday 9:30 AM – 8:00 PM | Sunday 9:30 AM – 3:00 PM
+- **Delivery**: 100% Free Shipping & Secret Discreet Packaging across India
+
+## Key Product Categories (35 Products)
+- **Men's Vitality**: Sultan Fire Capsule (₹1,099), Sultan Fire Testosterone Booster Capsule (₹1,499), Sultan Fire Spray (₹1,099), Sultan Power Oil (₹999), Sultan Thunder Man Capsules (₹1,999), Urja Gold Testosterone Booster (₹2,490), Viron Forte Extra Time Kit (₹2,999), Nonstop Power Capsules (₹2,490), Mustang Power Capsule (₹1,499), Redo Knight Rider 365 Series
+- **Women's Care**: Female Care Range (₹1,799), Breast Beauty Shape Roll On Oil (₹999), Female Fertility Capsules (₹3,000)
+- **Combos & Kits**: Sultan Testosterone Booster and Power Oil Combo (₹1,999), Asthi Sudhar Oil & Tablets Combo (₹2,999), जीवनश्री किट (मिनी) (₹2,490)
+- **Diabetes & Heart**: Dilco Diaba Powder (₹3,490), Madhusol Powder (₹2,999), B.P. Care Capsule (₹750), Veins Cleanser Powder (₹899)
+- **Skin & Hair**: Psoriasis Care Capsules (₹1,299), Psoriasis Care Oil (₹2,490), Hair Neutra Capsule (₹756), Aloe Vera Capsules (₹1,099)
+- **Immunity & Wellness**: Shudh Shilajit Capsules (₹2,999), Panch Tulsi Ark (₹999), Mass Gainer Powder (₹1,499), Poshak Powder (₹1,999)
+
